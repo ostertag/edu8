@@ -53,7 +53,13 @@
           "min_clearance": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -94,9 +100,9 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "error",
+        "npth_inside_courtyard": "ignore",
         "padstack": "warning",
-        "pth_inside_courtyard": "error",
+        "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
@@ -124,23 +130,23 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
-        "min_microvia_diameter": 0.2,
-        "min_microvia_drill": 0.1,
+        "min_microvia_diameter": 0.0,
+        "min_microvia_drill": 0.0,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -187,7 +193,14 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.15,
+        0.2,
+        0.3,
+        0.4,
+        0.6
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -214,7 +227,20 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.9,
+          "drill": 0.4
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -244,7 +270,148 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "isolated_pin_label|254000|787400|c08c42f7-d51e-4f78-bfbb-baf06536e425|00000000-0000-0000-0000-000000000000|/23191b72-6019-4c25-92d2-500a4c50d2b1||",
+        "not used"
+      ],
+      [
+        "isolated_pin_label|254000|812800|6685b2ea-b3b7-4da3-a845-4cbcd01b621e|00000000-0000-0000-0000-000000000000|/23191b72-6019-4c25-92d2-500a4c50d2b1||",
+        "not used"
+      ],
+      [
+        "isolated_pin_label|292100|304800|6add4a86-db3d-440c-9cc5-1bb081d83196|00000000-0000-0000-0000-000000000000|/23191b72-6019-4c25-92d2-500a4c50d2b1||",
+        "not used"
+      ],
+      [
+        "pin_to_pin|2146300|279400|a60904f3-60e1-47c6-9eaf-1c56a19ace74|5e9a3df9-8563-4599-a60a-15bbf26fd15f|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|304800|f4ad84f1-f5a3-4a25-b494-a33e6af7933a|87269484-d45a-4be7-90c0-7fd88f35a6ac|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|330200|74369f35-f469-49b6-8b2a-a2c7460d70b1|bd981aad-2316-467e-ae1c-955eac3296f4|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|355600|97b163c2-a3b0-4979-83d3-f78af817e043|9d867902-faa8-4641-a369-9ace033f0637|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|381000|da340fbc-79ba-4eec-aaab-9bf38173a1cc|b8b51c7e-28fd-48a8-99d1-a93531900d47|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|406400|f5a3e3fb-215f-4b4e-bd7e-d47093b7a1d3|a7d0ddb6-1711-4289-bcd0-892b8a3bf22d|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|431800|a8b1a2bf-f4c4-444b-9868-8e3e627908cd|479a021a-f28b-4efd-b299-0c864b1b0da9|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|457200|c1c505eb-3a19-40f7-bcca-8526b1bf6bdf|bda72823-890a-411a-ad03-7c606858dab0|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|800100|74c43c3e-2390-45b3-b0bb-1586f6efe1dd|bd981aad-2316-467e-ae1c-955eac3296f4|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|825500|57a81db7-fab0-492b-80fb-b83d5f7ee49a|9d867902-faa8-4641-a369-9ace033f0637|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|850900|2464e22c-4fa6-4748-9da6-88675863880d|b8b51c7e-28fd-48a8-99d1-a93531900d47|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|876300|694bb9af-348c-4d29-b570-a8c7018e07ef|a7d0ddb6-1711-4289-bcd0-892b8a3bf22d|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|901700|48fbaa2e-25ee-4faf-ac88-a2c0735147bc|479a021a-f28b-4efd-b299-0c864b1b0da9|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|927100|a7be8267-7c08-4f44-bf77-44b1ec3f71b7|bda72823-890a-411a-ad03-7c606858dab0|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|952500|e013411b-85f1-499c-bf9b-4e4972af92ad|737fa903-16c9-4e9f-94f3-9d5697b196eb|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2146300|977900|32a6d8f1-9822-4fa7-baca-a167d4751ebc|5e416dd3-cd1d-4ef9-8e38-03ce1e455516|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-1016000|23d5487c-8036-46b7-8c51-ca8398b59c52|bc0dff7b-971b-4232-9e30-2b0fe97b88a0|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-838200|66f122cb-627e-422f-a6d5-90721d8e77bc|df1e6611-58aa-4ad7-afb9-1eb59227c10c|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-863600|75000944-c3ba-4bc4-8ef1-b084952359bf|d65623bc-598a-4191-8c8b-93f328707d7d|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-889000|982ecd6f-a6b5-4cb2-b269-e6e808f641b1|c18059d8-aa11-4f85-9be2-92cad7bc398c|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-914400|01e45171-b1df-4d88-816b-857f22c70578|b9bec93e-0324-4e29-94d9-b844b1f15e45|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-939800|563f09f9-0517-40d6-be0b-f7960344af63|36a5208f-c196-42cb-a690-2efd653eb25e|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-965200|7a9f786c-d7de-40c5-bb1a-1664177a6d5c|e2d85835-75ef-4d84-9f7a-7f0db3746b1c|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|2654300|-990600|4fb1cee3-5caf-444e-a8a3-ad8e313acd2c|d61a4541-94a4-43a6-8b6b-042e084bf958|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-812800|32cba5a6-e8e5-4067-b69c-963d7de72bf1|63d37067-7cb1-4935-bba1-ee5b78063dec|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-838200|2af72390-6aea-4147-af30-624b9df05ebb|10ba6f09-9093-453d-9f33-b0a73c52059d|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-863600|be054439-e16e-401b-b491-12cc3cc82c9e|5899a00b-4c1b-44cf-877c-fea0834410ce|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-889000|381f04dd-cef3-4c83-b18c-ce9cac5e78c0|264eb5f5-d8c8-4b64-b117-85898c1fd2e6|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-914400|7d977c68-5e9e-4abc-9b6d-d2e0d14e9352|c0105c64-e490-40f9-8b7b-547e08b46cdc|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-939800|69d10326-cf7e-4e5f-bb3c-06ea82fdeb98|73fda467-cdb8-4fe2-b3c1-f554496eff40|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-965200|c52f5258-503e-4111-9a9a-cbabfd8145be|a95d0ac1-c0c6-48dc-af2f-e4288f624b7c|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ],
+      [
+        "pin_to_pin|4114800|-990600|6ca4a560-6dd2-4878-9ad9-c6f7604f2481|0d63c376-2752-4a2a-9842-9a1b96155ffa|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1|/23191b72-6019-4c25-92d2-500a4c50d2b1",
+        "tri-state pin will be input only"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -672,9 +839,9 @@
     ]
   ],
   "text_variables": {
-    "DAY": "30",
+    "DAY": "12",
     "GITHUB": "ostertag/edu8",
-    "MONTH": "03",
+    "MONTH": "10",
     "REVISION": "1.0",
     "TITLE": "Arithmetic Logic Unit",
     "YEAR": "2026"
