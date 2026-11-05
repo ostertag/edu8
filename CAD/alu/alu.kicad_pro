@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +60,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|48640000|87000000|035cbfb5-7741-443d-a229-4e4dd4b69d79|00000000-0000-0000-0000-000000000000",
+          "edited silkscreen layer"
+        ],
+        [
+          "silk_overlap|57223412|85388736|34b23887-56ff-4065-8156-20032ea3bc71|90e2ed7f-74c1-4a80-a8e8-3160076d90f8",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -117,7 +126,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -280,7 +289,7 @@
         "not used"
       ],
       [
-        "isolated_pin_label|292100|304800|6add4a86-db3d-440c-9cc5-1bb081d83196|00000000-0000-0000-0000-000000000000|/23191b72-6019-4c25-92d2-500a4c50d2b1||",
+        "isolated_pin_label|279400|304800|6add4a86-db3d-440c-9cc5-1bb081d83196|00000000-0000-0000-0000-000000000000|/23191b72-6019-4c25-92d2-500a4c50d2b1||",
         "not used"
       ],
       [
