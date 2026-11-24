@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +60,40 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|151360000|76430000|cb5f063b-2331-42d0-9c08-7f474e92c53a|00000000-0000-0000-0000-000000000000",
+          "modified footprint silkscreen"
+        ],
+        [
+          "padstack|55100000|85050000|bb13973b-66c0-42d3-af29-987720ea6701|00000000-0000-0000-0000-000000000000",
+          "ok"
+        ],
+        [
+          "padstack|55100000|93050000|d9f96b33-bfbb-4438-b873-9029c695dbe6|00000000-0000-0000-0000-000000000000",
+          "ok"
+        ],
+        [
+          "silk_overlap|134799853|74818736|a8e3c797-bdae-42be-83ae-ba9e172d39f1|de643220-8c6e-4a7b-9e34-a97f833810c3",
+          ""
+        ],
+        [
+          "starved_thermal|58455000|106800000|44cbe45a-5dc8-427a-930e-433754acf5b8|3d5a4c85-1a59-4f43-911a-ec60702885dd|F.Cu",
+          "cannot have more than 1 spoke"
+        ],
+        [
+          "starved_thermal|58455000|106800000|44cbe45a-5dc8-427a-930e-433754acf5b8|ea8563a8-3c83-4b9a-a99d-b8091a2722e2|F.Cu",
+          "cannot have more than 1 spoke"
+        ],
+        [
+          "starved_thermal|58455000|113200000|44cbe45a-5dc8-427a-930e-433754acf5b8|16769c34-91bc-4ec7-ba41-16986c5c79c5|F.Cu",
+          "cannot have more than 1 spoke"
+        ],
+        [
+          "starved_thermal|58455000|113200000|44cbe45a-5dc8-427a-930e-433754acf5b8|21b3f5f3-af4f-4aeb-b07f-bac041936f3b|F.Cu",
+          "cannot have more than 1 spoke"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -117,7 +150,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -270,7 +303,60 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|3238500|2197100|97e7213a-ee38-403a-9a39-85739423480a|2116864f-cbc7-4884-8d7e-dd5d817036f2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|3238500|2222500|19cc8cf6-3ff7-4988-a772-efec6aa7888b|2116864f-cbc7-4884-8d7e-dd5d817036f2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|3238500|2247900|e910c2ce-ee79-4510-b77a-d0d6ac904322|2116864f-cbc7-4884-8d7e-dd5d817036f2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|3238500|2273300|20be9cca-26e2-4870-8866-cd7746d09d91|2116864f-cbc7-4884-8d7e-dd5d817036f2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2311400|e19880db-46b2-49d6-817d-fa80b1d8058b|4e8b057c-f146-4c44-bcd4-0214c2efcc6d|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2336800|240439e0-0359-45b4-a435-94057b018991|64519c2c-4f86-43f8-a9f5-66e6c8530ff5|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2362200|036382d8-66bb-4163-8cea-c188146d4d33|16c782d6-b68f-4290-b861-d6b4c878b9c2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2387600|81264b47-5058-4748-9df6-b35b3c14cbf3|f0637edf-db93-4601-81dc-3b28daed4d38|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2413000|f37cc5d1-a0dd-4e44-bb9c-1414f4f00b9e|475c4c3a-e440-4c12-b5c8-b234060be4a2|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2438400|a55a1c63-4bce-4c29-86b3-d1b360237497|817fc5b1-28d8-4ae5-a7fc-10da80c34ccc|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2463800|4e61dee5-9f25-4f5d-b906-b9535f09420c|e3550988-ad37-4ab7-bd0f-706d73cabfff|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "pin_to_pin|711200|2489200|4affd1b9-92be-4406-b458-448be0564f5e|1f5e15a6-0d7a-4583-92ac-8a0edb9f3426|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55|/029afcd5-b135-4702-b52f-1b639f90cc55",
+        "tri-state pin is used as input only"
+      ],
+      [
+        "unconnected_wire_endpoint|4203700|3695700|3f5a6022-693f-4cab-a5d6-9ca3aad6a4e6|00000000-0000-0000-0000-000000000000|/029afcd5-b135-4702-b52f-1b639f90cc55||",
+        "local label"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -549,7 +635,10 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgb(255, 0, 32)",
+        "track_width": 0.3,
         "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       }
     ],
@@ -570,6 +659,18 @@
       {
         "netclass": "vcc3v3",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "vcc",
+        "pattern": "/V_{BUS}"
+      },
+      {
+        "netclass": "vcc",
+        "pattern": "/V_{BUS2}"
+      },
+      {
+        "netclass": "vcc",
+        "pattern": "/V_{IN}"
       }
     ]
   },
