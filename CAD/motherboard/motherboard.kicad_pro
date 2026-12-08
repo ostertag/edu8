@@ -701,7 +701,7 @@
         "uuid": "5c84e57d-fe5d-4ff9-9e0b-480b10e3fdba"
       }
     ],
-    "used_designators": "RN1-20",
+    "used_designators": "J16,#FLG1-2,#PWR132-136,C40,RN25-26",
     "variants": []
   },
   "sheets": [
@@ -711,9 +711,9 @@
     ]
   ],
   "text_variables": {
-    "DAY": "03",
+    "DAY": "06",
     "GITHUB": "ostertag/edu8",
-    "MONTH": "03",
+    "MONTH": "12",
     "REVISION": "1.0",
     "TITLE": "EDU8 Motherboard",
     "YEAR": "2026"
