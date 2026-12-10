@@ -60,7 +60,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|54650000|81570000|afbfc23d-7e94-43ef-8c49-974302882d8b|00000000-0000-0000-0000-000000000000",
+          "modified footprint silkscreen"
+        ],
+        [
+          "silk_overlap|92615475|135775027|b53f3dd2-0435-44e6-8afe-df3b5ad9c2a6|ba27dbdc-6615-476c-913f-49602f2052c1",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -117,7 +126,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -688,7 +697,7 @@
         "uuid": "20a0e775-8649-4541-860a-ec03f368d910"
       }
     ],
-    "used_designators": "U1,C1-2,D1-9,#PWR6-35,#PWR76-77,R1,#FLG1-2,J2-7,RN1-2,H7-8",
+    "used_designators": "#PWR78-82,H9-13",
     "variants": []
   },
   "sheets": [
