@@ -60,7 +60,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_overlap|93215475|92450027|28ce3be6-7ab4-4d8a-8889-e06f8fe26184|da970c1c-ebef-4abd-aa4e-0c5f3b3b8a2a",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -688,7 +693,7 @@
         "uuid": "decee6c7-b92b-40b3-b440-d639c1c68ce0"
       }
     ],
-    "used_designators": "U8,#PWR26,#PWR38-40",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
