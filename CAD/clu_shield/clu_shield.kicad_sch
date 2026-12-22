@@ -3250,8 +3250,8 @@
 		)
 	)
 	(rectangle
-		(start 213.36 100.33)
-		(end 259.08 140.97)
+		(start 226.06 100.33)
+		(end 271.78 140.97)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3309,9 +3309,21 @@
 		)
 		(uuid "8953288d-c4c8-41fb-97a4-4196fa4aa787")
 	)
+	(text "step_inc"
+		(exclude_from_sim no)
+		(at 158.242 145.288 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "b4130046-9cce-4d78-ae24-7a4e653ea0f1")
+	)
 	(text "manual controls select"
 		(exclude_from_sim no)
-		(at 160.782 145.542 0)
+		(at 191.262 145.542 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3388,7 +3400,7 @@
 		(uuid "c487d816-0be4-4f9f-8c9a-56f2a42468b2")
 	)
 	(junction
-		(at 158.75 120.65)
+		(at 189.23 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3beed27-4c11-43ee-967a-4679d21b46ed")
@@ -3416,6 +3428,10 @@
 	(no_connect
 		(at 86.36 41.91)
 		(uuid "771a6ad4-32d5-47e9-94de-8ee9d94aa649")
+	)
+	(no_connect
+		(at 157.48 115.57)
+		(uuid "7bbf76db-bbdb-4e87-819b-154fc4948679")
 	)
 	(no_connect
 		(at 97.79 115.57)
@@ -3896,7 +3912,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 115.57) (xy 173.99 121.92)
+			(xy 204.47 115.57) (xy 204.47 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4096,7 +4112,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 116.84) (xy 146.05 118.11)
+			(xy 176.53 116.84) (xy 176.53 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4186,7 +4202,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 129.54) (xy 173.99 130.81)
+			(xy 204.47 129.54) (xy 204.47 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4226,7 +4242,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 120.65) (xy 158.75 121.92)
+			(xy 189.23 120.65) (xy 189.23 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4356,7 +4372,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 129.54) (xy 158.75 130.81)
+			(xy 189.23 129.54) (xy 189.23 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4403,6 +4419,16 @@
 			(type default)
 		)
 		(uuid "4a1890ba-1269-4fc4-80ee-542097011b5d")
+	)
+	(wire
+		(pts
+			(xy 146.05 118.11) (xy 146.05 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b75b33d-aa91-48c4-a775-da388eb510e8")
 	)
 	(wire
 		(pts
@@ -4456,7 +4482,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 118.11) (xy 147.32 118.11)
+			(xy 176.53 118.11) (xy 177.8 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4556,7 +4582,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 138.43) (xy 158.75 139.7)
+			(xy 189.23 138.43) (xy 189.23 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4606,7 +4632,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 115.57) (xy 173.99 115.57)
+			(xy 187.96 115.57) (xy 204.47 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4746,6 +4772,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 138.43) (xy 160.02 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7280475c-74a2-485e-9e63-414ccbc9a985")
+	)
+	(wire
+		(pts
 			(xy 67.31 177.8) (xy 67.31 171.45)
 		)
 		(stroke
@@ -4753,6 +4789,16 @@
 			(type default)
 		)
 		(uuid "7283319c-16c5-4339-999d-143472dc2e32")
+	)
+	(wire
+		(pts
+			(xy 147.32 118.11) (xy 146.05 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73379ae7-7883-4acc-ad81-2f172f4ac99c")
 	)
 	(wire
 		(pts
@@ -4906,6 +4952,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 120.65) (xy 160.02 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e494818-5560-4ec9-8714-66da4f41d1c0")
+	)
+	(wire
+		(pts
 			(xy 48.26 83.82) (xy 48.26 85.09)
 		)
 		(stroke
@@ -4926,7 +4982,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 120.65) (xy 160.02 120.65)
+			(xy 189.23 120.65) (xy 190.5 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4936,7 +4992,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 120.65) (xy 158.75 120.65)
+			(xy 187.96 120.65) (xy 189.23 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4993,6 +5049,16 @@
 			(type default)
 		)
 		(uuid "ab8ab2ed-291c-4ea0-91c5-3e09ddca2602")
+	)
+	(wire
+		(pts
+			(xy 160.02 120.65) (xy 160.02 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac41b9f7-c5f8-453e-9dd2-f6a4b068a2d5")
 	)
 	(wire
 		(pts
@@ -5166,7 +5232,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 138.43) (xy 173.99 139.7)
+			(xy 204.47 138.43) (xy 204.47 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5423,6 +5489,16 @@
 			(type default)
 		)
 		(uuid "f9ca404d-a23a-4c24-a72f-232163f4b2f1")
+	)
+	(wire
+		(pts
+			(xy 160.02 129.54) (xy 160.02 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba46d42-3c85-4e4f-968b-48f6ae72d614")
 	)
 	(wire
 		(pts
@@ -7178,7 +7254,7 @@
 		(uuid "04846618-0d9d-48df-a04e-441d745eefdb")
 	)
 	(label "ucode_ctrl"
-		(at 158.75 115.57 0)
+		(at 189.23 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7376,6 +7452,16 @@
 			(justify left bottom)
 		)
 		(uuid "508338ee-c95b-4bd1-ac35-6ad073631a24")
+	)
+	(label "sig3.6"
+		(at 157.48 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5151deb8-7c3e-4a0d-b9df-288b53a435d1")
 	)
 	(label "sig3.1"
 		(at 91.44 90.17 0)
@@ -7829,7 +7915,7 @@
 	)
 	(global_label "man_ctrl"
 		(shape input)
-		(at 160.02 120.65 0)
+		(at 190.5 120.65 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7839,7 +7925,7 @@
 		)
 		(uuid "0a2a7c7e-01b7-44c7-be03-17ab961c8fd4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.2298 120.65 0)
+			(at 201.7098 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7959,6 +8045,83 @@
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
 					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 146.05 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04a9cfd7-939e-4d66-b81e-e76c6e3a4c2e")
+		(property "Reference" "#PWR050"
+			(at 146.05 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 142.24 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 146.05 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6048aefa-4c55-40d0-b740-920ab45a1a5f")
+		)
+		(instances
+			(project "clu_shield"
+				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -8108,6 +8271,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2296"
+			(at 104.14 134.9374 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 100.33 134.62 0)
 			(hide yes)
@@ -8201,6 +8375,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2296"
+			(at 46.99 134.9374 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 43.18 134.62 0)
 			(hide yes)
@@ -8229,7 +8414,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 139.7 0)
+		(at 204.47 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8239,7 +8424,7 @@
 		(dnp no)
 		(uuid "19cde05b-1134-45c4-923a-9deab859444a")
 		(property "Reference" "#PWR057"
-			(at 173.99 146.05 0)
+			(at 204.47 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8435,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 178.054 141.732 0)
+			(at 208.534 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8260,7 +8445,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 139.7 0)
+			(at 204.47 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8271,7 +8456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 139.7 0)
+			(at 204.47 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8282,7 +8467,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 139.7 0)
+			(at 204.47 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8447,6 +8632,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 46.99 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "445be94a-f0a4-43f4-8ae0-e098c3381b16")
 		)
@@ -8527,6 +8723,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 92.71 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0cc173f4-82e8-4b2b-ba1c-aa21b899ed73")
 		)
@@ -8537,6 +8744,83 @@
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "241179a5-9eea-4a56-8765-2035e3a9e1d0")
+		(property "Reference" "#PWR051"
+			(at 160.02 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 164.084 141.732 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03875b24-7494-4987-b502-8ba08f38c5c4")
+		)
+		(instances
+			(project "clu_shield"
+				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -8788,7 +9072,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 158.75 125.73 180)
+		(at 189.23 125.73 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8798,8 +9082,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32372217-60f3-41b4-9365-715c1e3e6645")
-		(property "Reference" "R9"
-			(at 161.29 124.4599 0)
+		(property "Reference" "R11"
+			(at 191.77 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8810,7 +9094,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 161.29 126.9999 0)
+			(at 191.77 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8821,7 +9105,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 160.528 125.73 90)
+			(at 191.008 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8832,7 +9116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 125.73 0)
+			(at 189.23 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8843,7 +9127,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 158.75 125.73 0)
+			(at 189.23 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 191.77 124.4599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8862,7 +9157,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9024,7 +9319,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173.99 125.73 180)
+		(at 204.47 125.73 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9035,7 +9330,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ffcb406-d142-4dcf-9b0c-1c398604f83d")
 		(property "Reference" "R10"
-			(at 176.53 124.4599 0)
+			(at 207.01 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9045,8 +9340,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 176.53 126.9999 0)
+		(property "Value" "10k"
+			(at 207.01 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9057,7 +9352,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 175.768 125.73 90)
+			(at 206.248 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9068,7 +9363,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 125.73 0)
+			(at 204.47 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9079,7 +9374,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 173.99 125.73 0)
+			(at 204.47 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 207.01 124.4599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9162,6 +9468,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 43.18 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 45.72 124.4599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9343,7 +9660,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 139.7 0)
+		(at 189.23 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9353,7 +9670,7 @@
 		(dnp no)
 		(uuid "52425a57-13b4-4249-b78f-62833b9e5fdd")
 		(property "Reference" "#PWR056"
-			(at 158.75 146.05 0)
+			(at 189.23 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9364,7 +9681,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.814 141.732 0)
+			(at 193.294 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9374,7 +9691,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 139.7 0)
+			(at 189.23 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9385,7 +9702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 139.7 0)
+			(at 189.23 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9396,7 +9713,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 139.7 0)
+			(at 189.23 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +9737,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 173.99 134.62 90)
+		(at 204.47 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9431,7 +9748,7 @@
 		(fields_autoplaced yes)
 		(uuid "534b4fbd-22c6-43d0-8563-3d390d70a668")
 		(property "Reference" "D10"
-			(at 177.8 134.9374 90)
+			(at 208.28 134.9374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9442,7 +9759,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 177.8 137.4774 90)
+			(at 208.28 137.4774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9453,7 +9770,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 173.99 134.62 0)
+			(at 204.47 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,7 +9781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 134.62 0)
+			(at 204.47 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +9792,18 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 173.99 134.62 0)
+			(at 204.47 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 208.28 134.9374 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9486,7 +9814,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 173.99 134.62 0)
+			(at 204.47 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9512,41 +9840,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 217.17 121.92 0)
+		(lib_id "Device:LED")
+		(at 160.02 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5ec7d8ee-4615-41d1-800a-6c8d42f1ab80")
-		(property "Reference" "H4"
-			(at 219.71 120.6499 0)
+		(uuid "56b57814-c123-479c-aceb-f15696cd2e9a")
+		(property "Reference" "D9"
+			(at 163.83 134.9374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "ToolingHole"
-			(at 219.71 123.1899 0)
+		(property "Value" "LED"
+			(at 163.83 137.4774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "MountingHole:ToolingHole_1.152mm"
-			(at 217.17 121.92 0)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 160.02 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9557,7 +9885,111 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 121.92 0)
+			(at 160.02 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 160.02 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 163.83 134.9374 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 160.02 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cfd77d66-07ca-4e96-b8a7-91c549ca240b")
+		)
+		(pin "1"
+			(uuid "e9c2e7f2-cdb6-42bf-bc15-6b50e66ff290")
+		)
+		(instances
+			(project "clu_shield"
+				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 229.87 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ec7d8ee-4615-41d1-800a-6c8d42f1ab80")
+		(property "Reference" "H2"
+			(at 232.41 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ToolingHole"
+			(at 232.41 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:ToolingHole_1.152mm"
+			(at 229.87 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9568,7 +10000,7 @@
 			)
 		)
 		(property "Description" "Tooling Hole without connection"
-			(at 217.17 121.92 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9581,7 +10013,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "H4")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -9643,6 +10075,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 55.88 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 57.4675 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9811,6 +10254,17 @@
 		)
 		(property "Description" "Switch, single pole double throw"
 			(at 124.46 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 124.46 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10134,6 +10588,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2998803"
+			(at 121.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "fc94197c-ecc5-4771-bf68-5236173c65c8")
 		)
@@ -10154,7 +10619,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 146.05 116.84 0)
+		(at 176.53 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10164,7 +10629,7 @@
 		(dnp no)
 		(uuid "7ab5d9db-2c82-486a-8b54-8d4cdf85517e")
 		(property "Reference" "#PWR028"
-			(at 146.05 120.65 0)
+			(at 176.53 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10175,7 +10640,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 142.24 115.062 0)
+			(at 172.72 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10185,7 +10650,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 116.84 0)
+			(at 176.53 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10196,7 +10661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 116.84 0)
+			(at 176.53 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10207,7 +10672,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 146.05 116.84 0)
+			(at 176.53 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10287,6 +10752,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 73.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 77.47 134.9374 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10490,7 +10966,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 233.68 105.41 0)
+		(at 246.38 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10501,7 +10977,7 @@
 		(fields_autoplaced yes)
 		(uuid "83576e56-611e-4f02-bc26-f0e40556f129")
 		(property "Reference" "FID2"
-			(at 236.22 104.1399 0)
+			(at 248.92 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10512,7 +10988,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 236.22 106.6799 0)
+			(at 248.92 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10523,7 +10999,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_0.5mm_Mask1mm"
-			(at 233.68 105.41 0)
+			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10534,7 +11010,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 105.41 0)
+			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10545,7 +11021,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 233.68 105.41 0)
+			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10629,6 +11105,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2998803"
+			(at 66.04 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "55e0ee8a-d35d-49d0-9946-57cbc6fce360")
 		)
@@ -10649,7 +11136,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 217.17 114.3 0)
+		(at 229.87 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10659,8 +11146,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "877f6140-32dc-4a60-8f40-f2e290d0d61e")
-		(property "Reference" "H3"
-			(at 219.71 113.0299 0)
+		(property "Reference" "H1"
+			(at 232.41 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10671,7 +11158,7 @@
 			)
 		)
 		(property "Value" "ToolingHole"
-			(at 219.71 115.5699 0)
+			(at 232.41 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10682,7 +11169,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:ToolingHole_1.152mm"
-			(at 217.17 114.3 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,7 +11180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 114.3 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10704,7 +11191,7 @@
 			)
 		)
 		(property "Description" "Tooling Hole without connection"
-			(at 217.17 114.3 0)
+			(at 229.87 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10717,7 +11204,100 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "H3")
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 160.02 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a62b1a5-5c3b-4e5c-a7fb-b38ce576f617")
+		(property "Reference" "R9"
+			(at 162.56 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 162.56 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 158.242 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 160.02 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 162.56 124.4599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5212736e-56d4-4f88-a04e-01b91f60e2d9")
+		)
+		(pin "1"
+			(uuid "0c905179-d616-41ce-883b-5390469ec2e6")
+		)
+		(instances
+			(project "clu_shield"
+				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -10801,6 +11381,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 152.4 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94375ba5-1521-4dfe-8ffd-e916e6c55731")
+		(property "Reference" "SW15"
+			(at 152.4 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 152.4 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8-bit_computer:SW_Slide_SPDT_8.5x3.8mm"
+			(at 152.4 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 152.4 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 152.4 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f8b0bbbc-9abf-4da7-8d22-ff97cbf93b22")
+		)
+		(pin "1"
+			(uuid "b32c5948-1750-4cde-ab59-c1200ee2f026")
+		)
+		(pin "2"
+			(uuid "ac42bb15-542d-41b7-af6e-208edb25817e")
+		)
+		(instances
+			(project "clu_shield"
+				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
+					(reference "SW15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 144.78 46.99 180)
 		(unit 1)
@@ -10856,6 +11530,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 144.78 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 146.3675 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11123,6 +11808,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 177.8 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "360c7875-1583-41b3-936a-2a7fedac5aa6")
 		)
@@ -11203,6 +11899,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2296"
+			(at 103.1875 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 101.6 46.99 0)
 			(hide yes)
@@ -11231,7 +11938,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 158.75 134.62 90)
+		(at 189.23 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11241,8 +11948,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a461502a-6a47-43bb-b849-b0ba93fac36e")
-		(property "Reference" "D9"
-			(at 162.56 134.9374 90)
+		(property "Reference" "D11"
+			(at 193.04 134.9374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11253,7 +11960,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 162.56 137.4774 90)
+			(at 193.04 137.4774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11264,7 +11971,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 158.75 134.62 0)
+			(at 189.23 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11275,7 +11982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 134.62 0)
+			(at 189.23 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11286,7 +11993,18 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 158.75 134.62 0)
+			(at 189.23 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 193.04 134.9374 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11297,7 +12015,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 158.75 134.62 0)
+			(at 189.23 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11316,7 +12034,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "D9")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -11455,6 +12173,17 @@
 		)
 		(property "Description" "Switch, single pole double throw"
 			(at 35.56 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 35.56 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11636,6 +12365,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2998803"
+			(at 166.37 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "6536eb0d-39d5-40a0-ad5a-bd9d206e16f2")
 		)
@@ -11656,7 +12396,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 217.17 105.41 0)
+		(at 229.87 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11667,7 +12407,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8f5800a-c096-4d2b-95f0-6139fbf4732d")
 		(property "Reference" "FID1"
-			(at 219.71 104.1399 0)
+			(at 232.41 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11678,7 +12418,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 219.71 106.6799 0)
+			(at 232.41 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11689,7 +12429,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_0.5mm_Mask1mm"
-			(at 217.17 105.41 0)
+			(at 229.87 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11700,7 +12440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 105.41 0)
+			(at 229.87 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +12451,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 217.17 105.41 0)
+			(at 229.87 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11786,6 +12526,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x30, script generated"
 			(at 72.39 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2883689"
+			(at 73.66 185.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11961,6 +12712,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2296"
+			(at 133.35 134.9374 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 129.54 134.62 0)
 			(hide yes)
@@ -11989,7 +12751,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 217.17 129.54 0)
+		(at 229.87 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11999,8 +12761,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c781fb7b-8929-4de8-b79b-5a8272d29d76")
-		(property "Reference" "H5"
-			(at 219.71 128.2699 0)
+		(property "Reference" "H3"
+			(at 232.41 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12011,7 +12773,7 @@
 			)
 		)
 		(property "Value" "ToolingHole"
-			(at 219.71 130.8099 0)
+			(at 232.41 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12022,7 +12784,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:ToolingHole_1.152mm"
-			(at 217.17 129.54 0)
+			(at 229.87 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12033,7 +12795,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 129.54 0)
+			(at 229.87 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12044,7 +12806,7 @@
 			)
 		)
 		(property "Description" "Tooling Hole without connection"
-			(at 217.17 129.54 0)
+			(at 229.87 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12057,7 +12819,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "H5")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -12119,6 +12881,17 @@
 		)
 		(property "Description" "Switch, single pole double throw"
 			(at 35.56 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 35.56 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12204,6 +12977,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 44.45 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C32713268"
+			(at 45.72 18.4149 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12538,7 +13322,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 217.17 137.16 0)
+		(at 229.87 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12548,8 +13332,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcf77274-3e49-434f-bed9-fae4de9d8b4a")
-		(property "Reference" "H6"
-			(at 219.71 135.8899 0)
+		(property "Reference" "H4"
+			(at 232.41 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12560,7 +13344,7 @@
 			)
 		)
 		(property "Value" "ToolingHole"
-			(at 219.71 138.4299 0)
+			(at 232.41 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12571,7 +13355,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:ToolingHole_1.152mm"
-			(at 217.17 137.16 0)
+			(at 229.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12582,7 +13366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 137.16 0)
+			(at 229.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12593,7 +13377,7 @@
 			)
 		)
 		(property "Description" "Tooling Hole without connection"
-			(at 217.17 137.16 0)
+			(at 229.87 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12606,7 +13390,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "H6")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -12754,6 +13538,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2998803"
+			(at 92.71 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "65f5814d-fed2-4630-b384-a4deae48554c")
 		)
@@ -12837,6 +13632,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 135.89 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ae8f423d-eacb-4f0f-82c5-10a939161621")
 		)
@@ -12910,6 +13716,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 100.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 102.87 124.4599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13155,6 +13972,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 132.08 124.4599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1415e43d-d3a9-49eb-8091-fa818bbdbbfd")
 		)
@@ -13249,7 +14077,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 152.4 118.11 0)
+		(at 182.88 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13259,8 +14087,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f56b66a1-67af-427a-ad43-75888f2b1e31")
-		(property "Reference" "SW15"
-			(at 152.4 109.22 0)
+		(property "Reference" "SW16"
+			(at 182.88 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13270,7 +14098,7 @@
 			)
 		)
 		(property "Value" "SW_SPDT"
-			(at 152.4 111.76 0)
+			(at 182.88 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13280,7 +14108,7 @@
 			)
 		)
 		(property "Footprint" "8-bit_computer:SW_Slide_SPDT_8.5x3.8mm"
-			(at 152.4 118.11 0)
+			(at 182.88 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,7 +14119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 125.73 0)
+			(at 182.88 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13302,7 +14130,18 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 152.4 118.11 0)
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 182.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13324,7 +14163,7 @@
 		(instances
 			(project "clu_shield"
 				(path "/88263078-63dc-430d-a9ae-d056af0aafa5"
-					(reference "SW15")
+					(reference "SW16")
 					(unit 1)
 				)
 			)
@@ -13474,6 +14313,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C32713268"
+			(at 100.33 18.4149 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c56a0c54-b632-4221-89d7-e50277e98364")
 		)
@@ -13556,6 +14406,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 76.2 124.4599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d730650b-27b8-4b39-b2b6-28c0c9ae7922")
 		)
@@ -13627,6 +14488,17 @@
 		)
 		(property "Description" "Switch, single pole double throw"
 			(at 81.28 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2998803"
+			(at 81.28 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13799,6 +14671,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 186.69 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 188.2775 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
