@@ -62,7 +62,7 @@
       ],
       "drc_exclusions": [
         [
-          "silk_overlap|102915475|87425027|77af6fc4-80a8-46a8-9145-1953654645a7|ed52ed93-fc6a-49e4-9164-128e46a961cb",
+          "silk_overlap|97923412|86663736|77af6fc4-80a8-46a8-9145-1953654645a7|ed52ed93-fc6a-49e4-9164-128e46a961cb",
           ""
         ]
       ],
@@ -488,7 +488,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "warning",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -693,7 +693,7 @@
         "uuid": "b77c3cc2-f818-473c-b6df-194b5faf8ab3"
       }
     ],
-    "used_designators": "#PWR28-29,D3,R4-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

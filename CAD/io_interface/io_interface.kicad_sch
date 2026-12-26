@@ -13081,6 +13081,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 246.634 54.356 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 246.634 56.896 0)
 			(show_name no)
@@ -13171,6 +13175,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C75755"
+		  (at 151.765 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 151.765 92.71 0)
@@ -13323,6 +13331,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C84256"
+		  (at 246.634 81.026 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "LED"
 			(at 246.634 83.566 0)
@@ -13571,6 +13583,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C75755"
+		  (at 120.015 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 120.015 92.71 0)
 			(show_name no)
@@ -13800,6 +13816,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C75755"
+		  (at 56.515 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 56.515 92.71 0)
@@ -15119,6 +15139,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 239.776 94.996 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 239.776 97.536 0)
 			(show_name no)
@@ -15286,6 +15310,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C84256"
+		  (at 246.634 45.466 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "LED"
 			(at 246.634 48.006 0)
@@ -15765,6 +15793,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 246.634 18.796 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 246.634 21.336 0)
 			(show_name no)
@@ -15934,6 +15966,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 246.634 63.246 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 246.634 65.786 0)
 			(show_name no)
@@ -16024,6 +16060,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C75755"
+		  (at 183.515 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 183.515 92.71 0)
@@ -16410,6 +16450,10 @@
 				)
 				(justify right)
 			)
+		)
+		(property "LCSC" "C492438"
+		  (at 24.384 168.148 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x20_Pin"
 			(at 32.766 170.688 0)
@@ -18100,6 +18144,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 246.634 72.136 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 246.634 74.676 0)
 			(show_name no)
@@ -18190,6 +18238,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C84256"
+		  (at 246.634 27.686 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "LED"
 			(at 246.634 30.226 0)
@@ -18513,6 +18565,10 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C15850"
+		  (at 35.814 115.57 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "10uF"
 			(at 35.814 118.11 0)
 			(show_name no)
@@ -18593,6 +18649,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C75755"
+		  (at 24.765 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 24.765 92.71 0)
@@ -18898,6 +18958,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C75755"
+		  (at 88.265 95.25 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_01x26_Pin"
 			(at 88.265 92.71 0)
@@ -19441,6 +19505,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+		  (at 246.634 36.576 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "LED"
 			(at 246.634 39.116 0)
 			(show_name no)
@@ -19922,6 +19990,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C20197"
+		  (at 257.81 27.94 90)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "1k"
 			(at 257.81 30.48 90)
 			(show_name no)
@@ -20096,6 +20168,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C28233"
+		  (at 127.254 116.84 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "100nF"
 			(at 127.254 119.38 0)
@@ -20332,6 +20408,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C20197"
+		  (at 257.81 62.23 90)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "1k"
 			(at 257.81 64.77 90)
 			(show_name no)
@@ -20507,6 +20587,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C17513"
+		  (at 250.19 94.996 90)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "1k"
 			(at 250.19 97.536 90)
