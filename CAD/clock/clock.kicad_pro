@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 1.5,
+          "height": 2.5,
+          "width": 2.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -61,6 +61,10 @@
         }
       ],
       "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|143700000|88800000|b4d5a77b-4dc0-455c-9e78-4e9643647468|00000000-0000-0000-0000-000000000000",
+          "increased annular width"
+        ],
         [
           "lib_footprint_mismatch|149350000|76440000|9bdb7fdd-da4b-4db4-b9ac-48788dec2522|00000000-0000-0000-0000-000000000000",
           "modified silkscreen"
@@ -110,8 +114,8 @@
           "ok"
         ],
         [
-          "silk_overlap|77560000|79200000|005382d9-08fb-4eaf-8ef5-7883d277891b|20152670-d1ab-45f3-bf5c-6ce40c69c75b",
-          "ok"
+          "silk_overlap|77550000|80200000|005382d9-08fb-4eaf-8ef5-7883d277891b|20152670-d1ab-45f3-bf5c-6ce40c69c75b",
+          ""
         ],
         [
           "silk_overlap|91900000|77000000|39f8651d-feb7-40fe-bbbe-28cb887fb040|fd7eb5c0-bdcd-43d7-9580-bf0c73884d9e",
@@ -331,7 +335,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "lib_symbol_mismatch|330200|482600|676a7f68-cf36-4009-a6f2-7204f21a78ba|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -749,7 +758,7 @@
         "uuid": "c4e64fe8-673b-40c3-921d-34edd8794816"
       }
     ],
-    "used_designators": "SW9,C24,#PWR53",
+    "used_designators": "Y2",
     "variants": []
   },
   "sheets": [
